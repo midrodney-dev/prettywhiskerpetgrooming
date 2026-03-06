@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pretty Whiskers | Pet Grooming</title>
+    <meta name="description"
+        content="Luxury pet grooming services. We treat your furry friends like family with our premium bath, haircut, and spa packages.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="sparkles-container"></div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <!-- Using text styled to look like the logo -->
+            <div class="logo-text">PRETTY WHISKERS</div>
+            <div class="logo-subtext">PET GROOMING</div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="btn-primary" id="book-nav-btn">Book Appointment</button>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <div class="badge">Top Rated Groomer ✨</div>
+            <h1 class="hero-title">Experience the <br><span class="highlight">Gold Standard</span></h1>
+            <p class="hero-subtitle">Professional, stress-free grooming that leaves your pets looking adorable and
+                feeling their absolute best.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary btn-large">View Packages</button>
+                <button class="btn-secondary btn-large">Meet Our Groomers</button>
+            </div>
+
+            <div class="stats-row">
+                <div class="stat">
+                    <h3>5k+</h3>
+                    <p>Happy Pets</p>
+                </div>
+                <div class="stat">
+                    <h3>10+</h3>
+                    <p>Years Exp.</p>
+                </div>
+                <div class="stat">
+                    <h3>100%</h3>
+                    <p>Cage-Free</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image-wrapper">
+            <div class="glass-card decor-card floating">
+                <div class="icon-circle">✂️</div>
+                <div>
+                    <p class="title">Expert Styling</p>
+                    <p class="desc">Breed-specific cuts</p>
+                </div>
+            </div>
+            <div class="glass-card decor-card-2 floating-delayed">
+                <div class="icon-circle">🛁</div>
+                <div>
+                    <p class="title">Spa Day</p>
+                    <p class="desc">Relaxing oatmeal baths</p>
+                </div>
+            </div>
+            <div class="hero-image-frame">
+                <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Happy dog getting a bath" class="hero-img">
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="services-section">
+        <div class="section-header">
+            <h2>Our Spa Packages</h2>
+            <p>Tailored luxury treatments for every breed, size, and coat type.</p>
+        </div>
+
+        <div class="service-grid">
+            <div class="service-card">
+                <div class="card-icon">🧼</div>
+                <h3>Bath & Brush</h3>
+                <p>Perfect for maintaining a healthy coat between haircuts. Includes premium shampoo, blow dry, thorough
+                    brush out, nail trim, and ear cleaning.</p>
+                <ul class="service-features">
+                    <li>✓ Premium Shampoo</li>
+                    <li>✓ Blueberry Facial</li>
+                    <li>✓ Nail Trim & Grind</li>
+                </ul>
+                <div class="card-footer">
+                    <span class="price">From $45</span>
+                    <button class="btn-outline">Book Now</button>
+                </div>
+            </div>
+
+            <div class="service-card popular">
+                <div class="popular-badge">Signature Package</div>
+                <div class="card-icon">✂️</div>
+                <h3>The Full Groom</h3>
+                <p>The ultimate makeover. Includes everything in the Bath & Brush package, plus a full-body custom
+                    haircut styled to your preference.</p>
+                <ul class="service-features">
+                    <li>✓ All Bath Features</li>
+                    <li>✓ Custom Haircut</li>
+                    <li>✓ Pad Trimming & Sanitary</li>
+                </ul>
+                <div class="card-footer">
+                    <span class="price">From $75</span>
+                    <button class="btn-primary">Book Now</button>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="card-icon">✨</div>
+                <h3>Puppy Intro</h3>
+                <p>A gentle introduction to grooming for puppies under 6 months. Lots of treats, breaks, and positive
+                    reinforcement to build confidence.</p>
+                <ul class="service-features">
+                    <li>✓ Gentle Tearless Bath</li>
+                    <li>✓ Face & Foot Trim</li>
+                    <li>✓ Positive Reinforcement</li>
+                </ul>
+                <div class="card-footer">
+                    <span class="price">From $35</span>
+                    <button class="btn-outline">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="banner" class="cta-banner">
+        <div class="banner-content">
+            <h2>First time visiting us?</h2>
+            <p>Let us treat your pet! Get a complimentary upgraded spa package (value $25) on your first visit.</p>
+            <button class="btn-primary btn-large btn-inverse">Claim Offer & Book</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <div class="logo-text">PRETTY WHISKERS</div>
+                    <div class="logo-subtext">PET GROOMING</div>
+                </div>
+                <p>Where every pet is treated like royalty. Providing stress-free, luxury grooming services in your
+                    neighborhood.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Working Hours</h4>
+                <p>Mon - Fri: 8:00 AM - 6:00 PM</p>
+                <p>Saturday: 9:00 AM - 4:00 PM</p>
+                <p>Sunday: Closed</p>
+            </div>
+            <div class="footer-links">
+                <h4>Contact Us</h4>
+                <p>📍 123 Puppy Lane, Barkville</p>
+                <p>📞 (555) 123-4567</p>
+                <p>✉️ luxury@prettywhiskers.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pretty Whiskers Pet Grooming. Ready for Vercel deployment.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
